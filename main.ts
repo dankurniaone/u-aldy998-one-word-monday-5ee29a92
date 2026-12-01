@@ -1,9 +1,11 @@
 // One Word Monday — u-aldy998-one-word-monday-5ee29a92
-// The entry is a single word that sums up Monday: "unweekend".
-// The weekend is over; what remains is its opposite. One word, no explanation.
+// The entry is a single word that sums up Monday: "weeklag".
+// Jetlag for the week: two days off, and you still land behind.
+// It is invented, not a dictionary word, and it names the Monday
+// transition itself rather than generic dread.
 import { mkdirSync, writeFileSync } from "node:fs";
 
-const WORD = "unweekend";
+const WORD = "weeklag";
 const OUT_DIR = "/output";
 const OUT_FILE = `${OUT_DIR}/entry.txt`;
 
